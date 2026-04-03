@@ -1,0 +1,4290 @@
+[
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "10",
+    "majorName": "남성캐쥬얼",
+    "minorCode": "10",
+    "minorName": "상의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "10",
+    "majorName": "남성캐쥬얼",
+    "minorCode": "15",
+    "minorName": "세트"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "10",
+    "majorName": "남성캐쥬얼",
+    "minorCode": "20",
+    "minorName": "아우터"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "10",
+    "majorName": "남성캐쥬얼",
+    "minorCode": "25",
+    "minorName": "특종"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "10",
+    "majorName": "남성캐쥬얼",
+    "minorCode": "30",
+    "minorName": "하의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "10",
+    "minorName": "상의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "15",
+    "minorName": "세트"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "20",
+    "minorName": "아우터"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "25",
+    "minorName": "정장"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "30",
+    "minorName": "특종"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "15",
+    "majorName": "남성클래식",
+    "minorCode": "35",
+    "minorName": "하의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "20",
+    "majorName": "레포츠용품",
+    "minorCode": "10",
+    "minorName": "스포츠슈즈"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "20",
+    "majorName": "레포츠용품",
+    "minorCode": "15",
+    "minorName": "스포츠잡화"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "10",
+    "minorName": "골프의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "15",
+    "minorName": "등산/캠핑/낚시의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "20",
+    "minorName": "스포츠의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "25",
+    "minorName": "시즌스포츠의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "30",
+    "minorName": "골프의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "35",
+    "minorName": "등산의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "40",
+    "minorName": "비치웨어"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "35",
+    "majorName": "레포츠의류",
+    "minorCode": "45",
+    "minorName": "스키복"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "36",
+    "majorName": "영유아의류(36개월미만)",
+    "minorCode": "26",
+    "minorName": "남녀공용"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "36",
+    "majorName": "영유아의류(36개월미만)",
+    "minorCode": "27",
+    "minorName": "남아의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "36",
+    "majorName": "영유아의류(36개월미만)",
+    "minorCode": "28",
+    "minorName": "여아의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "37",
+    "majorName": "어린이의류(만3~13세이하)",
+    "minorCode": "29",
+    "minorName": "남녀공용의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "37",
+    "majorName": "어린이의류(만3~13세이하)",
+    "minorCode": "30",
+    "minorName": "남아의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "37",
+    "majorName": "어린이의류(만3~13세이하)",
+    "minorCode": "31",
+    "minorName": "여아의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "40",
+    "majorName": "여성의류",
+    "minorCode": "10",
+    "minorName": "상의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "40",
+    "majorName": "여성의류",
+    "minorCode": "15",
+    "minorName": "세트"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "40",
+    "majorName": "여성의류",
+    "minorCode": "20",
+    "minorName": "아우터"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "40",
+    "majorName": "여성의류",
+    "minorCode": "25",
+    "minorName": "특종"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "40",
+    "majorName": "여성의류",
+    "minorCode": "30",
+    "minorName": "하의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "45",
+    "majorName": "유니섹스",
+    "minorCode": "10",
+    "minorName": "상의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "45",
+    "majorName": "유니섹스",
+    "minorCode": "15",
+    "minorName": "아우터"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "45",
+    "majorName": "유니섹스",
+    "minorCode": "20",
+    "minorName": "하의"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "21",
+    "minorName": "남아스포츠의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "22",
+    "minorName": "남아이벤트의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "23",
+    "minorName": "남여공용스포츠의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "24",
+    "minorName": "남여공용의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "25",
+    "minorName": "여아스포츠의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "46",
+    "majorName": "어린이스포츠의류(만3~13세이하)",
+    "minorCode": "26",
+    "minorName": "여아이벤트의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "47",
+    "majorName": "유아(만3~8세이하)",
+    "minorCode": "27",
+    "minorName": "남녀공용의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "47",
+    "majorName": "유아(만3~8세이하)",
+    "minorCode": "28",
+    "minorName": "남아의류"
+  },
+  {
+    "cat": "10",
+    "catName": "패션",
+    "majorCode": "47",
+    "majorName": "유아(만3~8세이하)",
+    "minorCode": "29",
+    "minorName": "여아의류"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "10",
+    "majorName": "시계/쥬얼리",
+    "minorCode": "10",
+    "minorName": "귀금속"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "10",
+    "majorName": "시계/쥬얼리",
+    "minorCode": "15",
+    "minorName": "시계"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "10",
+    "majorName": "시계/쥬얼리",
+    "minorCode": "20",
+    "minorName": "쥬얼리"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "10",
+    "majorName": "시계/쥬얼리",
+    "minorCode": "21",
+    "minorName": "명품 쥬얼리"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "10",
+    "majorName": "시계/쥬얼리",
+    "minorCode": "25",
+    "minorName": "명품 쥬얼리"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "21",
+    "minorName": "남녀공용신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "22",
+    "minorName": "남녀공용잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "23",
+    "minorName": "남아신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "24",
+    "minorName": "남아잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "25",
+    "minorName": "여아신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "11",
+    "majorName": "영유아신발/잡화(~36개월미만)",
+    "minorCode": "26",
+    "minorName": "여아잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "15",
+    "majorName": "언더웨어",
+    "minorCode": "10",
+    "minorName": "남성"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "15",
+    "majorName": "언더웨어",
+    "minorCode": "15",
+    "minorName": "여성"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "15",
+    "majorName": "언더웨어",
+    "minorCode": "20",
+    "minorName": "주니어"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "21",
+    "minorName": "남녀공용신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "22",
+    "minorName": "남녀공용잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "23",
+    "minorName": "남아신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "24",
+    "minorName": "남아잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "25",
+    "minorName": "여아신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "16",
+    "majorName": "어린이신발/잡화(만3~13세이하)",
+    "minorCode": "26",
+    "minorName": "여아잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "10",
+    "minorName": "선글라스/안경"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "15",
+    "minorName": "섬유잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "20",
+    "minorName": "여행용"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "25",
+    "minorName": "지갑"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "30",
+    "minorName": "핸드백/가방"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "35",
+    "minorName": "기타 소품"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "40",
+    "minorName": "명품 선글라스/안경"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "45",
+    "minorName": "명품 섬유잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "50",
+    "minorName": "명품 지갑"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "55",
+    "minorName": "명품 핸드백/가방"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "60",
+    "minorName": "명품 기타 소품"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "20",
+    "majorName": "잡화",
+    "minorCode": "65",
+    "minorName": "스포츠잡화"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "10",
+    "minorName": "남녀공용신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "15",
+    "minorName": "남성신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "20",
+    "minorName": "신발용품"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "25",
+    "minorName": "여성신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "30",
+    "minorName": "명품 남녀공용신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "35",
+    "minorName": "명품 남성신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "40",
+    "minorName": "명품 여성신발"
+  },
+  {
+    "cat": "15",
+    "catName": "패션잡화",
+    "majorCode": "25",
+    "majorName": "신발",
+    "minorCode": "45",
+    "minorName": "스포츠슈즈"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "10",
+    "majorName": "격투기/복싱",
+    "minorCode": "10",
+    "minorName": "격투기/복싱용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "10",
+    "minorName": "골프공/로스트볼"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "15",
+    "minorName": "골프백"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "20",
+    "minorName": "골프용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "25",
+    "minorName": "골프의류"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "30",
+    "minorName": "골프잡화"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "35",
+    "minorName": "골프클럽"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "15",
+    "majorName": "골프",
+    "minorCode": "40",
+    "minorName": "골프필드용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "20",
+    "majorName": "낚시",
+    "minorCode": "10",
+    "minorName": "낚시가방"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "20",
+    "majorName": "낚시",
+    "minorCode": "15",
+    "minorName": "낚시릴"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "20",
+    "majorName": "낚시",
+    "minorCode": "20",
+    "minorName": "낚시의류/잡화"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "20",
+    "majorName": "낚시",
+    "minorCode": "25",
+    "minorName": "낚싯대"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "20",
+    "majorName": "낚시",
+    "minorCode": "30",
+    "minorName": "기타 낚시용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "25",
+    "majorName": "농구",
+    "minorCode": "10",
+    "minorName": "농구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "30",
+    "majorName": "당구",
+    "minorCode": "15",
+    "minorName": "당구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "20",
+    "minorName": "등산가방"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "25",
+    "minorName": "등산용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "30",
+    "minorName": "등산의류"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "35",
+    "minorName": "등산잡화"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "40",
+    "minorName": "등산장비"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "35",
+    "majorName": "등산",
+    "minorCode": "45",
+    "minorName": "등산화"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "40",
+    "majorName": "럭비",
+    "minorCode": "10",
+    "minorName": "럭비용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "45",
+    "majorName": "롤러/보드",
+    "minorCode": "10",
+    "minorName": "롤러/보드용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "50",
+    "majorName": "배구",
+    "minorCode": "10",
+    "minorName": "배구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "55",
+    "majorName": "배드민턴",
+    "minorCode": "10",
+    "minorName": "배드민턴용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "60",
+    "majorName": "볼링",
+    "minorCode": "10",
+    "minorName": "볼링용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "65",
+    "majorName": "수상스포츠",
+    "minorCode": "10",
+    "minorName": "수상스포츠용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "70",
+    "majorName": "수영",
+    "minorCode": "10",
+    "minorName": "남성수영복"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "70",
+    "majorName": "수영",
+    "minorCode": "15",
+    "minorName": "비치웨어"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "70",
+    "majorName": "수영",
+    "minorCode": "20",
+    "minorName": "수영용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "70",
+    "majorName": "수영",
+    "minorCode": "25",
+    "minorName": "여성수영복"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "75",
+    "majorName": "스케이트",
+    "minorCode": "10",
+    "minorName": "스케이트용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "10",
+    "minorName": "보드복"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "11",
+    "minorName": "기타 스키/보드용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "15",
+    "minorName": "스노보드장비"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "20",
+    "minorName": "스키/보드방한용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "25",
+    "minorName": "스키/보드용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "30",
+    "minorName": "스키복"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "80",
+    "majorName": "스키/보드",
+    "minorCode": "35",
+    "minorName": "스키장비"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "81",
+    "majorName": "하키",
+    "minorCode": "10",
+    "minorName": "하키용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "10",
+    "minorName": "러닝머신"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "15",
+    "minorName": "스트레칭운동기구"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "20",
+    "minorName": "웨이트트레이닝기구"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "25",
+    "minorName": "헬스소품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "30",
+    "minorName": "헬스용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "82",
+    "majorName": "헬스",
+    "minorCode": "35",
+    "minorName": "훌라후프"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "83",
+    "majorName": "기타 레저용품",
+    "minorCode": "10",
+    "minorName": "기타 레저용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "85",
+    "majorName": "스포츠액세서리",
+    "minorCode": "10",
+    "minorName": "스포츠액세서리용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "90",
+    "majorName": "승마",
+    "minorCode": "10",
+    "minorName": "대상"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "91",
+    "majorName": "야구",
+    "minorCode": "10",
+    "minorName": "야구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "92",
+    "majorName": "오토바이/스쿠터",
+    "minorCode": "10",
+    "minorName": "오토바이/스쿠터용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "93",
+    "majorName": "요가/필라테스",
+    "minorCode": "10",
+    "minorName": "요가/필라테스용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "94",
+    "majorName": "자전거",
+    "minorCode": "10",
+    "minorName": "자전거/MTB"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "94",
+    "majorName": "자전거",
+    "minorCode": "15",
+    "minorName": "자전거의류/잡화"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "94",
+    "majorName": "자전거",
+    "minorCode": "20",
+    "minorName": "헬멧"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "95",
+    "majorName": "암벽등반",
+    "minorCode": "10",
+    "minorName": "암벽등반용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "96",
+    "majorName": "축구",
+    "minorCode": "10",
+    "minorName": "축구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "97",
+    "majorName": "캠핑",
+    "minorCode": "10",
+    "minorName": "기타 캠핑용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "97",
+    "majorName": "캠핑",
+    "minorCode": "15",
+    "minorName": "랜턴"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "97",
+    "majorName": "캠핑",
+    "minorCode": "20",
+    "minorName": "캠핑용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "97",
+    "majorName": "캠핑",
+    "minorCode": "25",
+    "minorName": "캠핑조리/취사용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "97",
+    "majorName": "캠핑",
+    "minorCode": "30",
+    "minorName": "텐트"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "98",
+    "majorName": "탁구",
+    "minorCode": "10",
+    "minorName": "탁구용품"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "99",
+    "majorName": "테니스/스쿼시",
+    "minorCode": "10",
+    "minorName": "스쿼시"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "99",
+    "majorName": "테니스/스쿼시",
+    "minorCode": "15",
+    "minorName": "테니스"
+  },
+  {
+    "cat": "20",
+    "catName": "스포츠/레저",
+    "majorCode": "99",
+    "majorName": "테니스/스쿼시",
+    "minorCode": "20",
+    "minorName": "기타 테니스/스쿼시용품"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "10",
+    "majorName": "기초화장품",
+    "minorCode": "10",
+    "minorName": "기초케어"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "10",
+    "majorName": "기초화장품",
+    "minorCode": "15",
+    "minorName": "남성화장품"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "10",
+    "majorName": "기초화장품",
+    "minorCode": "20",
+    "minorName": "마스크/팩"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "10",
+    "majorName": "기초화장품",
+    "minorCode": "25",
+    "minorName": "선케어/태닝"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "10",
+    "majorName": "기초화장품",
+    "minorCode": "30",
+    "minorName": "클렌징"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "15",
+    "majorName": "색조화장품",
+    "minorCode": "10",
+    "minorName": "베이스메이크업"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "15",
+    "majorName": "색조화장품",
+    "minorCode": "20",
+    "minorName": "포인트메이크업"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "20",
+    "majorName": "이미용기기",
+    "minorCode": "10",
+    "minorName": "미용기기"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "20",
+    "majorName": "이미용기기",
+    "minorCode": "15",
+    "minorName": "헤어기기"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "25",
+    "majorName": "이미용품",
+    "minorCode": "10",
+    "minorName": "네일케어"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "25",
+    "majorName": "이미용품",
+    "minorCode": "15",
+    "minorName": "맘&베이비케어"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "25",
+    "majorName": "이미용품",
+    "minorCode": "20",
+    "minorName": "미용소품"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "25",
+    "majorName": "이미용품",
+    "minorCode": "25",
+    "minorName": "방향류"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "30",
+    "majorName": "헤어/바디용품",
+    "minorCode": "10",
+    "minorName": "바디케어"
+  },
+  {
+    "cat": "30",
+    "catName": "뷰티",
+    "majorCode": "30",
+    "majorName": "헤어/바디용품",
+    "minorCode": "15",
+    "minorName": "헤어케어"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "10",
+    "majorName": "건강의료용품",
+    "minorCode": "10",
+    "minorName": "건강측정용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "10",
+    "majorName": "건강의료용품",
+    "minorCode": "15",
+    "minorName": "기타 건강용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "10",
+    "minorName": "원예공구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "15",
+    "minorName": "전기용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "20",
+    "minorName": "전동공구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "25",
+    "minorName": "절삭공구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "30",
+    "minorName": "측정공구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "15",
+    "majorName": "공구",
+    "minorCode": "35",
+    "minorName": "기타 공구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "20",
+    "majorName": "e쿠폰",
+    "minorCode": "10",
+    "minorName": "상품권/기프트카드"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "20",
+    "majorName": "e쿠폰",
+    "minorCode": "15",
+    "minorName": "온라인전용상품권"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "25",
+    "majorName": "기타 일상용품",
+    "minorCode": "10",
+    "minorName": "기타 일상용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "30",
+    "majorName": "담배용품",
+    "minorCode": "10",
+    "minorName": "담배"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "30",
+    "majorName": "담배용품",
+    "minorCode": "15",
+    "minorName": "담배관련액세서리"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "10",
+    "minorName": "보안용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "15",
+    "minorName": "생활잡화류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "20",
+    "minorName": "성인용기저귀"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "25",
+    "minorName": "이미용소품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "30",
+    "minorName": "재봉용소품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "35",
+    "minorName": "제사/장례용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "40",
+    "minorName": "화장소품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "40",
+    "majorName": "생활용품",
+    "minorCode": "45",
+    "minorName": "환경용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "45",
+    "majorName": "세탁용품",
+    "minorCode": "10",
+    "minorName": "세탁/건조용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "45",
+    "majorName": "세탁용품",
+    "minorCode": "15",
+    "minorName": "세탁세제류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "50",
+    "majorName": "수집품",
+    "minorCode": "10",
+    "minorName": "모형/프라모델"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "50",
+    "majorName": "수집품",
+    "minorCode": "15",
+    "minorName": "무선/RC"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "50",
+    "majorName": "수집품",
+    "minorCode": "20",
+    "minorName": "퍼즐/블록/마술"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "10",
+    "minorName": "강아지간식"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "15",
+    "minorName": "강아지건강/관리용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "20",
+    "minorName": "강아지계단/스텝"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "25",
+    "minorName": "강아지미용/목욕"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "30",
+    "minorName": "강아지배변용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "35",
+    "minorName": "강아지사료"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "40",
+    "minorName": "강아지장난감/훈련"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "45",
+    "minorName": "고양이간식"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "50",
+    "minorName": "고양이건강/관리용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "55",
+    "minorName": "고양이미용/목욕"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "60",
+    "minorName": "고양이배변용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "65",
+    "minorName": "고양이사료"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "70",
+    "minorName": "고양이쉼터"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "75",
+    "minorName": "고양이장난감"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "76",
+    "minorName": "관상어용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "77",
+    "minorName": "소동물/가축용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "80",
+    "minorName": "기타 애완용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "85",
+    "minorName": "애완식기/급수기"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "90",
+    "minorName": "애완안전문/울타리"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "95",
+    "minorName": "애완야외용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "96",
+    "minorName": "애완캐리어/유모차"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "97",
+    "minorName": "애완쿠션/하우스"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "55",
+    "majorName": "애완용품",
+    "minorCode": "98",
+    "minorName": "애완패션용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "60",
+    "majorName": "영유아용품",
+    "minorCode": "10",
+    "minorName": "수유용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "60",
+    "majorName": "영유아용품",
+    "minorCode": "15",
+    "minorName": "영유아식기류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "60",
+    "majorName": "영유아용품",
+    "minorCode": "20",
+    "minorName": "육아용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "60",
+    "majorName": "영유아용품",
+    "minorCode": "25",
+    "minorName": "이유용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "60",
+    "majorName": "영유아용품",
+    "minorCode": "30",
+    "minorName": "기타 영유아용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "10",
+    "minorName": "구강위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "15",
+    "minorName": "면도위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "20",
+    "minorName": "영유아위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "25",
+    "minorName": "위생용품세트류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "30",
+    "minorName": "화장지"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "65",
+    "majorName": "위생용품",
+    "minorCode": "35",
+    "minorName": "기타 위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "70",
+    "majorName": "의료기기",
+    "minorCode": "10",
+    "minorName": "기구/기계"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "70",
+    "majorName": "의료기기",
+    "minorCode": "15",
+    "minorName": "의료용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "70",
+    "majorName": "의료기기",
+    "minorCode": "20",
+    "minorName": "체외진단용시약"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "70",
+    "majorName": "의료기기",
+    "minorCode": "25",
+    "minorName": "치과재료"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "75",
+    "majorName": "의료용품",
+    "minorCode": "10",
+    "minorName": "건강용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "75",
+    "majorName": "의료용품",
+    "minorCode": "15",
+    "minorName": "의료위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "75",
+    "majorName": "의료용품",
+    "minorCode": "20",
+    "minorName": "측정기기"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "75",
+    "majorName": "의료용품",
+    "minorCode": "25",
+    "minorName": "활동보조용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "75",
+    "majorName": "의료용품",
+    "minorCode": "30",
+    "minorName": "기타 의료용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "10",
+    "minorName": "구강위생제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "15",
+    "minorName": "구강청결용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "20",
+    "minorName": "구취등의방지제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "25",
+    "minorName": "금연보조제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "30",
+    "minorName": "기타 제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "35",
+    "minorName": "내복용표준제조기준제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "40",
+    "minorName": "마스크"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "45",
+    "minorName": "모발제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "50",
+    "minorName": "살균.소독제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "55",
+    "minorName": "생리대"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "60",
+    "minorName": "외용표준제조기준제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "65",
+    "minorName": "외용소독제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "70",
+    "minorName": "콘택트렌즈관리용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "75",
+    "minorName": "파리/모기살충제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "80",
+    "minorName": "해충방역용제제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "80",
+    "majorName": "의약외품",
+    "minorCode": "85",
+    "minorName": "환부위생용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "10",
+    "minorName": "개개의기관계용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "15",
+    "minorName": "대사성의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "20",
+    "minorName": "마약"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "25",
+    "minorName": "신경계/감각기관용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "30",
+    "minorName": "일반의약품세트류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "35",
+    "minorName": "임산부용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "40",
+    "minorName": "조직세포의기능용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "45",
+    "minorName": "치료를주목적으로하지않는의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "50",
+    "minorName": "항병원생물성의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "85",
+    "majorName": "일반의약품",
+    "minorCode": "55",
+    "minorName": "기타 의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "90",
+    "majorName": "일용잡화",
+    "minorCode": "10",
+    "minorName": "살충/방충제"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "90",
+    "majorName": "일용잡화",
+    "minorCode": "15",
+    "minorName": "기타 일용잡화"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "10",
+    "minorName": "공기청정용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "15",
+    "minorName": "세차용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "20",
+    "minorName": "오토바이용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "25",
+    "minorName": "자동차음향/가전기기"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "30",
+    "minorName": "자동차인테리어"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "35",
+    "minorName": "정비/안전용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "40",
+    "minorName": "키용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "45",
+    "minorName": "편의용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "91",
+    "majorName": "자동차용품",
+    "minorCode": "50",
+    "minorName": "기타 차량용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "10",
+    "minorName": "개개의기관계용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "15",
+    "minorName": "대사성의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "20",
+    "minorName": "마약"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "25",
+    "minorName": "신경계/감각기관용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "30",
+    "minorName": "전문의약품세트류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "35",
+    "minorName": "조직세포의기능용의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "40",
+    "minorName": "치료를주목적으로하지않는의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "45",
+    "minorName": "항병원생물성의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "92",
+    "majorName": "전문의약품",
+    "minorCode": "50",
+    "minorName": "기타 의약품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "10",
+    "minorName": "식탁용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "15",
+    "minorName": "저장용기"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "20",
+    "minorName": "조리기구"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "25",
+    "minorName": "조리용기"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "30",
+    "minorName": "주방세제류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "35",
+    "minorName": "주방소모품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "40",
+    "minorName": "주방용품세트류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "45",
+    "minorName": "주방일회용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "95",
+    "majorName": "주방용품",
+    "minorCode": "50",
+    "minorName": "기타 주방용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "96",
+    "majorName": "청소/욕실용품",
+    "minorCode": "10",
+    "minorName": "욕실/화장실용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "96",
+    "majorName": "청소/욕실용품",
+    "minorCode": "15",
+    "minorName": "청소/욕실용품세트류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "96",
+    "majorName": "청소/욕실용품",
+    "minorCode": "20",
+    "minorName": "청소용세제류"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "96",
+    "majorName": "청소/욕실용품",
+    "minorCode": "25",
+    "minorName": "청소용품"
+  },
+  {
+    "cat": "40",
+    "catName": "생활용품",
+    "majorCode": "96",
+    "majorName": "청소/욕실용품",
+    "minorCode": "30",
+    "minorName": "타월"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "10",
+    "majorName": "DIY용품",
+    "minorCode": "10",
+    "minorName": "가스/수도부품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "10",
+    "majorName": "DIY용품",
+    "minorCode": "15",
+    "minorName": "건축/도장재료"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "10",
+    "majorName": "DIY용품",
+    "minorCode": "20",
+    "minorName": "도장용품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "10",
+    "majorName": "DIY용품",
+    "minorCode": "25",
+    "minorName": "벽재/바닥재"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "10",
+    "majorName": "DIY용품",
+    "minorCode": "30",
+    "minorName": "안전/보호용품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "15",
+    "majorName": "거실가구",
+    "minorCode": "10",
+    "minorName": "소파"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "15",
+    "majorName": "거실가구",
+    "minorCode": "15",
+    "minorName": "의자"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "15",
+    "majorName": "거실가구",
+    "minorCode": "20",
+    "minorName": "책상"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "15",
+    "majorName": "거실가구",
+    "minorCode": "25",
+    "minorName": "테이블"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "15",
+    "majorName": "거실가구",
+    "minorCode": "26",
+    "minorName": "거실장/TV장"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "20",
+    "majorName": "아동/주니어가구",
+    "minorCode": "10",
+    "minorName": "책상/의자/책장"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "20",
+    "majorName": "아동/주니어가구",
+    "minorCode": "15",
+    "minorName": "침대"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "25",
+    "majorName": "기타 인테리어",
+    "minorCode": "10",
+    "minorName": "기타 인테리어"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "25",
+    "majorName": "기타 인테리어",
+    "minorCode": "11",
+    "minorName": "인테리어 시공"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "30",
+    "majorName": "원예용품",
+    "minorCode": "10",
+    "minorName": "원예재료"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "35",
+    "majorName": "인테리어소품",
+    "minorCode": "10",
+    "minorName": "시계류"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "35",
+    "majorName": "인테리어소품",
+    "minorCode": "15",
+    "minorName": "장식용품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "35",
+    "majorName": "인테리어소품",
+    "minorCode": "20",
+    "minorName": "조명기구"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "35",
+    "majorName": "인테리어소품",
+    "minorCode": "25",
+    "minorName": "패브릭소품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "40",
+    "majorName": "장식가구",
+    "minorCode": "10",
+    "minorName": "수납가구"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "45",
+    "majorName": "주방가구",
+    "minorCode": "10",
+    "minorName": "레인지대"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "45",
+    "majorName": "주방가구",
+    "minorCode": "15",
+    "minorName": "식탁/의자"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "45",
+    "majorName": "주방가구",
+    "minorCode": "20",
+    "minorName": "기타 주방가구"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "10",
+    "minorName": "스프레드/매트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "15",
+    "minorName": "요"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "20",
+    "minorName": "이불커버/차렵이불/홑이불/겹이불"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "21",
+    "minorName": "베개/베개커버/베개솜"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "22",
+    "minorName": "기타 침구"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "50",
+    "majorName": "침구단품",
+    "minorCode": "25",
+    "minorName": "기타 침구단품"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "55",
+    "majorName": "침구세트",
+    "minorCode": "10",
+    "minorName": "매트커버세트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "55",
+    "majorName": "침구세트",
+    "minorCode": "15",
+    "minorName": "요이불세트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "55",
+    "majorName": "침구세트",
+    "minorCode": "20",
+    "minorName": "이불베개세트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "55",
+    "majorName": "침구세트",
+    "minorCode": "25",
+    "minorName": "침대커버세트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "60",
+    "majorName": "침실가구",
+    "minorCode": "10",
+    "minorName": "매트리스"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "60",
+    "majorName": "침실가구",
+    "minorCode": "15",
+    "minorName": "장롱/붙박이장"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "60",
+    "majorName": "침실가구",
+    "minorCode": "20",
+    "minorName": "침대"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "60",
+    "majorName": "침실가구",
+    "minorCode": "25",
+    "minorName": "화장대"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "65",
+    "majorName": "커튼/블라인드",
+    "minorCode": "10",
+    "minorName": "로만세이드/롤스크린/로만세트"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "65",
+    "majorName": "커튼/블라인드",
+    "minorCode": "15",
+    "minorName": "커튼"
+  },
+  {
+    "cat": "45",
+    "catName": "가구/인테리어",
+    "majorCode": "65",
+    "majorName": "커튼/블라인드",
+    "minorCode": "20",
+    "minorName": "기타 커튼/블라인드"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "10",
+    "majorName": "디지털기기",
+    "minorCode": "10",
+    "minorName": "게임기/타이틀"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "10",
+    "majorName": "디지털기기",
+    "minorCode": "15",
+    "minorName": "영상/음향기기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "10",
+    "majorName": "디지털기기",
+    "minorCode": "20",
+    "minorName": "차량용 기기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "10",
+    "majorName": "디지털기기",
+    "minorCode": "25",
+    "minorName": "카메라/광학기기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "15",
+    "majorName": "모바일/통신기기",
+    "minorCode": "10",
+    "minorName": "태블릿/웨어러블"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "15",
+    "majorName": "모바일/통신기기",
+    "minorCode": "15",
+    "minorName": "휴대폰 액세서리"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "15",
+    "majorName": "모바일/통신기기",
+    "minorCode": "20",
+    "minorName": "휴대폰/스마트폰"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "15",
+    "majorName": "모바일/통신기기",
+    "minorCode": "25",
+    "minorName": "기타 통신기기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "20",
+    "majorName": "생활가전",
+    "minorCode": "10",
+    "minorName": "소형 냉난방가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "20",
+    "majorName": "생활가전",
+    "minorCode": "15",
+    "minorName": "에어케어"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "20",
+    "majorName": "생활가전",
+    "minorCode": "20",
+    "minorName": "이미용가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "20",
+    "majorName": "생활가전",
+    "minorCode": "25",
+    "minorName": "청소기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "20",
+    "majorName": "생활가전",
+    "minorCode": "30",
+    "minorName": "기타 생활가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "25",
+    "majorName": "일반/대형가전",
+    "minorCode": "10",
+    "minorName": "TV/영상/음향가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "25",
+    "majorName": "일반/대형가전",
+    "minorCode": "15",
+    "minorName": "냉장고/김치냉장고"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "25",
+    "majorName": "일반/대형가전",
+    "minorCode": "20",
+    "minorName": "세탁기/건조기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "25",
+    "majorName": "일반/대형가전",
+    "minorCode": "25",
+    "minorName": "에어컨"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "30",
+    "minorName": "가스/전기레인지"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "35",
+    "minorName": "믹서기/분쇄기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "40",
+    "minorName": "빙수기/제빙기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "45",
+    "minorName": "세척기/건조기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "50",
+    "minorName": "오븐/그릴/전자레인지"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "55",
+    "minorName": "전기밥솥"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "60",
+    "minorName": "전기쿠커/포트"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "65",
+    "minorName": "정수기/연수기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "70",
+    "minorName": "진공포장기/음식물처리기"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "75",
+    "minorName": "커피머신/토스터"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "76",
+    "minorName": "기타 주방가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "30",
+    "majorName": "주방가전",
+    "minorCode": "80",
+    "minorName": "기타주방가전"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "10",
+    "minorName": "PC부품"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "15",
+    "minorName": "네트워크장비"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "20",
+    "minorName": "모니터/프린터"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "25",
+    "minorName": "저장장치"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "30",
+    "minorName": "컴퓨터"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "35",
+    "minorName": "키보드/마우스"
+  },
+  {
+    "cat": "50",
+    "catName": "가전/디지털",
+    "majorCode": "35",
+    "majorName": "컴퓨터/주변기기",
+    "minorCode": "40",
+    "minorName": "기타 주변기기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "10",
+    "minorName": "기타 e-Book"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "15",
+    "minorName": "사전"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "20",
+    "minorName": "어학관련서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "25",
+    "minorName": "유아/아동서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "30",
+    "minorName": "일반서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "35",
+    "minorName": "잡지"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "40",
+    "minorName": "참고서/수험서"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "10",
+    "majorName": "e-Book",
+    "minorCode": "45",
+    "minorName": "취미실용서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "10",
+    "minorName": "교육관련용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "15",
+    "minorName": "문구/사무용품세트류"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "20",
+    "minorName": "미술용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "25",
+    "minorName": "사무용기기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "30",
+    "minorName": "사무정리용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "35",
+    "minorName": "앨범용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "40",
+    "minorName": "일반사무용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "45",
+    "minorName": "제도용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "50",
+    "minorName": "종이류"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "55",
+    "minorName": "팬시"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "60",
+    "minorName": "필기용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "65",
+    "minorName": "화일/바인더용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "15",
+    "majorName": "문구/사무용품",
+    "minorCode": "70",
+    "minorName": "기타 문구/사무용품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "20",
+    "majorName": "비디오",
+    "minorCode": "10",
+    "minorName": "비디오CD/DVD/블루레이"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "20",
+    "majorName": "비디오",
+    "minorCode": "15",
+    "minorName": "비디오TAPE"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "10",
+    "minorName": "사전"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "15",
+    "minorName": "어학관련서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "20",
+    "minorName": "유아/아동서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "25",
+    "minorName": "일반서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "30",
+    "minorName": "잡지"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "35",
+    "minorName": "참고서/수험서"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "40",
+    "minorName": "취미실용서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "25",
+    "majorName": "서적",
+    "minorCode": "45",
+    "minorName": "기타 서적"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "45",
+    "minorName": "건반악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "50",
+    "minorName": "관악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "55",
+    "minorName": "국악악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "60",
+    "minorName": "전자악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "65",
+    "minorName": "타악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "70",
+    "minorName": "피아노/올겐류"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "75",
+    "minorName": "학습악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "80",
+    "minorName": "현악기"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "30",
+    "majorName": "악기",
+    "minorCode": "85",
+    "minorName": "기타 악기/부속품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "35",
+    "majorName": "영상물",
+    "minorCode": "10",
+    "minorName": "영상물/VOD"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "10",
+    "minorName": "게임"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "15",
+    "minorName": "미술/공작완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "20",
+    "minorName": "스포츠용완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "25",
+    "minorName": "시즌완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "30",
+    "minorName": "신생아/영유아완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "35",
+    "minorName": "역할놀이/소꿉놀이"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "40",
+    "minorName": "완구세트류"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "45",
+    "minorName": "원목교구/가베"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "50",
+    "minorName": "유아/어린이완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "55",
+    "minorName": "유아/어린이자전거"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "60",
+    "minorName": "유아동퍼즐"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "65",
+    "minorName": "음악/악기놀이"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "70",
+    "minorName": "자연/과학완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "75",
+    "minorName": "작동완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "80",
+    "minorName": "지적교육/음악완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "85",
+    "minorName": "캐릭터카드/딱지"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "40",
+    "majorName": "완구",
+    "minorCode": "90",
+    "minorName": "기타 완구"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "45",
+    "majorName": "음반",
+    "minorCode": "10",
+    "minorName": "음악CD/DVD/블루레이"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "45",
+    "majorName": "음반",
+    "minorCode": "15",
+    "minorName": "음악TAPE/LP"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "50",
+    "majorName": "음반/비디오소모품",
+    "minorCode": "10",
+    "minorName": "음반/비디오소모품"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "55",
+    "majorName": "음원",
+    "minorCode": "10",
+    "minorName": "음원"
+  },
+  {
+    "cat": "60",
+    "catName": "교육/문화",
+    "majorCode": "60",
+    "majorName": "기타 교육/문화용품",
+    "minorCode": "10",
+    "minorName": "기타 교육/문화용품"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "10",
+    "majorName": "농산물",
+    "minorCode": "10",
+    "minorName": "견과류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "10",
+    "majorName": "농산물",
+    "minorCode": "15",
+    "minorName": "곡류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "10",
+    "majorName": "농산물",
+    "minorCode": "20",
+    "minorName": "과일류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "10",
+    "majorName": "농산물",
+    "minorCode": "25",
+    "minorName": "채소류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "10",
+    "majorName": "농산물",
+    "minorCode": "30",
+    "minorName": "기타 농산물"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "15",
+    "majorName": "수산물",
+    "minorCode": "10",
+    "minorName": "생선"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "15",
+    "majorName": "수산물",
+    "minorCode": "15",
+    "minorName": "해산물/어패류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "15",
+    "majorName": "수산물",
+    "minorCode": "20",
+    "minorName": "기타 수산물"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "20",
+    "majorName": "신선식품세트류",
+    "minorCode": "10",
+    "minorName": "신선식품세트류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "25",
+    "majorName": "축산물",
+    "minorCode": "10",
+    "minorName": "알류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "25",
+    "majorName": "축산물",
+    "minorCode": "15",
+    "minorName": "육류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "25",
+    "majorName": "축산물",
+    "minorCode": "20",
+    "minorName": "조류"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "25",
+    "majorName": "축산물",
+    "minorCode": "25",
+    "minorName": "기타 축산물"
+  },
+  {
+    "cat": "65",
+    "catName": "신선식품",
+    "majorCode": "30",
+    "majorName": "기타 신선식품",
+    "minorCode": "10",
+    "minorName": "기타 신선식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "10",
+    "majorName": "가공식품세트류",
+    "minorCode": "10",
+    "minorName": "가공식품세트류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "10",
+    "majorName": "가공식품세트류",
+    "minorCode": "15",
+    "minorName": "음료/주류세트"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "10",
+    "minorName": "간식/건강식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "15",
+    "minorName": "건강기능식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "20",
+    "minorName": "건강보조식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "25",
+    "minorName": "다이어트식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "30",
+    "minorName": "천연건강식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "15",
+    "majorName": "건강식품",
+    "minorCode": "35",
+    "minorName": "기타 건강식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "20",
+    "majorName": "과자류",
+    "minorCode": "10",
+    "minorName": "과자세트류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "20",
+    "majorName": "과자류",
+    "minorCode": "15",
+    "minorName": "비스킷"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "20",
+    "majorName": "과자류",
+    "minorCode": "20",
+    "minorName": "사탕류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "20",
+    "majorName": "과자류",
+    "minorCode": "25",
+    "minorName": "전통과자"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "20",
+    "majorName": "과자류",
+    "minorCode": "30",
+    "minorName": "기타 과자류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "25",
+    "majorName": "냉동식품",
+    "minorCode": "10",
+    "minorName": "냉동가공식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "25",
+    "majorName": "냉동식품",
+    "minorCode": "15",
+    "minorName": "아이스크림"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "25",
+    "majorName": "냉동식품",
+    "minorCode": "20",
+    "minorName": "기타 냉동식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "30",
+    "majorName": "농산가공식품",
+    "minorCode": "10",
+    "minorName": "건식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "30",
+    "majorName": "농산가공식품",
+    "minorCode": "20",
+    "minorName": "기타 농산가공식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "35",
+    "majorName": "대용식재료",
+    "minorCode": "15",
+    "minorName": "면류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "35",
+    "majorName": "대용식재료",
+    "minorCode": "25",
+    "minorName": "기타 대용식재료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "40",
+    "majorName": "분말류",
+    "minorCode": "10",
+    "minorName": "농산물분말류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "40",
+    "majorName": "분말류",
+    "minorCode": "15",
+    "minorName": "밀가루분말류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "40",
+    "majorName": "분말류",
+    "minorCode": "20",
+    "minorName": "소스분말류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "40",
+    "majorName": "분말류",
+    "minorCode": "25",
+    "minorName": "기타 분말류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "45",
+    "majorName": "빵류/떡류",
+    "minorCode": "10",
+    "minorName": "떡류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "45",
+    "majorName": "빵류/떡류",
+    "minorCode": "15",
+    "minorName": "빵류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "50",
+    "majorName": "수산가공식품",
+    "minorCode": "10",
+    "minorName": "건어물"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "50",
+    "majorName": "수산가공식품",
+    "minorCode": "15",
+    "minorName": "해조류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "50",
+    "majorName": "수산가공식품",
+    "minorCode": "20",
+    "minorName": "기타 수산가공식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "55",
+    "majorName": "어육/연식품류",
+    "minorCode": "10",
+    "minorName": "어육제품류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "55",
+    "majorName": "어육/연식품류",
+    "minorCode": "15",
+    "minorName": "연식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "60",
+    "majorName": "영유아식품",
+    "minorCode": "10",
+    "minorName": "영유아식"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "60",
+    "majorName": "영유아식품",
+    "minorCode": "15",
+    "minorName": "영유아용간식"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "65",
+    "majorName": "유제품",
+    "minorCode": "10",
+    "minorName": "요구르트"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "65",
+    "majorName": "유제품",
+    "minorCode": "15",
+    "minorName": "우유"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "65",
+    "majorName": "유제품",
+    "minorCode": "20",
+    "minorName": "유가공품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "70",
+    "majorName": "음료류",
+    "minorCode": "10",
+    "minorName": "기능성/건강음료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "70",
+    "majorName": "음료류",
+    "minorCode": "15",
+    "minorName": "생수"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "70",
+    "majorName": "음료류",
+    "minorCode": "20",
+    "minorName": "주스"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "70",
+    "majorName": "음료류",
+    "minorCode": "25",
+    "minorName": "탄산음료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "70",
+    "majorName": "음료류",
+    "minorCode": "30",
+    "minorName": "기타 음료류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "75",
+    "majorName": "절임/발효식품",
+    "minorCode": "10",
+    "minorName": "김치류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "75",
+    "majorName": "절임/발효식품",
+    "minorCode": "15",
+    "minorName": "절임식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "75",
+    "majorName": "절임/발효식품",
+    "minorCode": "20",
+    "minorName": "젓갈/액젓류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "80",
+    "majorName": "조미료",
+    "minorCode": "10",
+    "minorName": "드레싱/소스"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "80",
+    "majorName": "조미료",
+    "minorCode": "15",
+    "minorName": "유지류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "80",
+    "majorName": "조미료",
+    "minorCode": "20",
+    "minorName": "장류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "80",
+    "majorName": "조미료",
+    "minorCode": "25",
+    "minorName": "종합조미료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "80",
+    "majorName": "조미료",
+    "minorCode": "30",
+    "minorName": "향신료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "85",
+    "majorName": "주류",
+    "minorCode": "10",
+    "minorName": "양조주"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "85",
+    "majorName": "주류",
+    "minorCode": "15",
+    "minorName": "증류주"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "85",
+    "majorName": "주류",
+    "minorCode": "20",
+    "minorName": "혼성주"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "85",
+    "majorName": "주류",
+    "minorCode": "25",
+    "minorName": "기타 주류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "86",
+    "majorName": "즉석/편의식품",
+    "minorCode": "10",
+    "minorName": "냉동대용식"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "86",
+    "majorName": "즉석/편의식품",
+    "minorCode": "15",
+    "minorName": "라면류"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "86",
+    "majorName": "즉석/편의식품",
+    "minorCode": "20",
+    "minorName": "즉석/조리식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "86",
+    "majorName": "즉석/편의식품",
+    "minorCode": "25",
+    "minorName": "편의식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "87",
+    "majorName": "차류",
+    "minorCode": "10",
+    "minorName": "고형차"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "87",
+    "majorName": "차류",
+    "minorCode": "15",
+    "minorName": "액상차"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "87",
+    "majorName": "차류",
+    "minorCode": "20",
+    "minorName": "차음료"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "87",
+    "majorName": "차류",
+    "minorCode": "25",
+    "minorName": "침출차"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "88",
+    "majorName": "축산가공식품",
+    "minorCode": "10",
+    "minorName": "조미육가공"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "88",
+    "majorName": "축산가공식품",
+    "minorCode": "15",
+    "minorName": "햄/소시지(통조림/병제외)"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "88",
+    "majorName": "축산가공식품",
+    "minorCode": "20",
+    "minorName": "기타 축산가공식품"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "10",
+    "minorName": "액상커피"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "15",
+    "minorName": "원두커피"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "20",
+    "minorName": "조제커피"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "25",
+    "minorName": "커피첨가물"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "30",
+    "minorName": "코코아/핫초코"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "89",
+    "majorName": "커피/코코아",
+    "minorCode": "35",
+    "minorName": "기타 커피/코코아"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "90",
+    "majorName": "통조림/병",
+    "minorCode": "10",
+    "minorName": "농산물통조림/병"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "90",
+    "majorName": "통조림/병",
+    "minorCode": "15",
+    "minorName": "수산물통조림/병"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "90",
+    "majorName": "통조림/병",
+    "minorCode": "20",
+    "minorName": "축산물통조림/병"
+  },
+  {
+    "cat": "70",
+    "catName": "가공식품",
+    "majorCode": "90",
+    "majorName": "통조림/병",
+    "minorCode": "25",
+    "minorName": "기타 통조림류"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "10",
+    "minorName": "광고"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "15",
+    "minorName": "교육"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "20",
+    "minorName": "꽃배달서비스"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "25",
+    "minorName": "대행서비스"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "30",
+    "minorName": "렌탈서비스"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "35",
+    "minorName": "상품/할인권"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "40",
+    "minorName": "핸드폰"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "10",
+    "majorName": "렌탈및기타 서비스",
+    "minorCode": "45",
+    "minorName": "기타 서비스"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "15",
+    "majorName": "보험금융",
+    "minorCode": "10",
+    "minorName": "보험"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "15",
+    "majorName": "보험금융",
+    "minorCode": "15",
+    "minorName": "은행"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "15",
+    "majorName": "보험금융",
+    "minorCode": "20",
+    "minorName": "증권"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "20",
+    "majorName": "여행/예약서비스",
+    "minorCode": "10",
+    "minorName": "여행"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "20",
+    "majorName": "여행/예약서비스",
+    "minorCode": "15",
+    "minorName": "여행(결제)"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "20",
+    "majorName": "여행/예약서비스",
+    "minorCode": "20",
+    "minorName": "여행(상담)"
+  },
+  {
+    "cat": "80",
+    "catName": "무형서비스",
+    "majorCode": "20",
+    "majorName": "여행/예약서비스",
+    "minorCode": "25",
+    "minorName": "예약"
+  }
+]
